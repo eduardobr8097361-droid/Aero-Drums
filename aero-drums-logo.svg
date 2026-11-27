@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#080b10"/>
+  <circle cx="256" cy="226" r="142" fill="#0e171c" stroke="#42e7e1" stroke-width="11"/>
+  <circle cx="256" cy="226" r="101" fill="none" stroke="#42e7e1" stroke-opacity=".35" stroke-width="3" stroke-dasharray="8 12"/>
+  <g stroke="#42e7e1" stroke-linecap="round" fill="none">
+    <path d="M163 300 316 128" stroke-width="19"/>
+    <path d="M207 126 349 306" stroke-width="19"/>
+    <circle cx="256" cy="226" r="27" fill="#42e7e1" stroke="none"/>
+  </g>
+  <text x="256" y="420" text-anchor="middle" fill="#eef3f6" font-family="Arial, sans-serif" font-size="43" font-weight="700" letter-spacing="7">AERO DRUMS</text>
+</svg>
